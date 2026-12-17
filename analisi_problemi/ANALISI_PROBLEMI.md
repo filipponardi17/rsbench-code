@@ -213,3 +213,5 @@ Tutti gli output vanno in `analisi_problemi/out/`. Gli script originali non sono
 ---
 
 **Seguito:** gli esperimenti rifatti in modo corretto, il test con il training e la conclusione sono in [`rq_esatti/CONCLUSIONE.md`](../rq_esatti/CONCLUSIONE.md).
+
+> **Aggiornamento:** il motivo per cui sullo XOR greedy e random davano la stessa accuratezza è spiegato in [`indagine_xor/README.md`](../indagine_xor/README.md): il training DPL sulla parità fallisce quasi sempre, indipendentemente dal conteggio. Con pre-training k-means degli encoder il conteggio torna a predire l’accuratezza.

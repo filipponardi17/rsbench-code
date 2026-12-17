@@ -1,0 +1,13 @@
+purezza k-means per posizione (solo diagnostica, non usata): [0.99  0.992 0.989 0.988]
+run 1 greedy fatto
+run 1 random fatto
+run 1 anti fatto
+run 2 greedy fatto
+run 2 random fatto
+run 2 anti fatto
+run 3 greedy fatto
+run 3 random fatto
+run 3 anti fatto
+run 4 greedy fatto
+run 4 random fatto
+run 4 anti fatto
