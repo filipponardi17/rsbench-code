@@ -209,3 +209,7 @@ python dpl_xor_jax.py 1 2 3 && python plot_dpl.py
 Mini-esperimento DPL, circa 3 minuti su CPU.
 
 Tutti gli output vanno in `analisi_problemi/out/`. Gli script originali non sono stati modificati.
+
+---
+
+**Seguito:** gli esperimenti rifatti in modo corretto, il test con il training e la conclusione sono in [`rq_esatti/CONCLUSIONE.md`](../rq_esatti/CONCLUSIONE.md).
