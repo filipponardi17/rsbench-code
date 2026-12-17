@@ -1,0 +1,10 @@
+formula,descr,positives,count_empty,count_full,rs_full,min_patterns_to_floor,rq1_steps_to_floor_greedy,rq1_steps_to_floor_random,rq1_mean_gap_log2,rq1_greedy_worse_somewhere,rq3_steps_to_floor_greedy,rq3_steps_to_floor_random,rq3_mean_gap_log2,rq3_greedy_worse_somewhere
+xor,c1^c2^c3^c4 (usata in rq1-rq6),8,65536,192,191,5,3.0,3.1,0.02,0.0,2.02,3.17,0.23,0.0
+alt_rq_alt,((c1==c2)&(c3==c4))|((c1!=c2)&(c3!=c4)) = NOT xor (rq*_alt),8,65536,192,191,5,3.0,3.1,0.02,0.0,2.02,3.17,0.23,0.0
+and,c1&c2&c3&c4,1,65536,24,23,5,4.33,7.35,2.813,0.0,4.23,7.45,2.169,0.0
+or,c1|c2|c3|c4,15,65536,24,23,5,4.31,7.26,2.791,0.0,4.17,7.33,2.248,0.0
+majority>=2,somma>=2,11,65536,24,23,4,3.1,5.1,0.925,0.04,2.92,5.29,0.908,0.01
+sum_eq,c1+c2==c3+c4 (tipo MNMath),6,65536,48,47,5,3.0,4.04,0.399,0.005,2.39,4.13,0.549,0.0
+and_or,(c1&c2)|(c3&c4),7,65536,8,7,5,3.23,4.69,0.885,0.08,2.84,4.93,0.961,0.02
+asym,c1|(c2&c3&~c4),9,65536,6,5,5,4.12,6.99,1.822,0.1,3.93,7.21,1.582,0.02
+weighted,(8c1+4c2+2c3+c4) mod 3 == 0,6,65536,48,47,5,3.0,3.98,0.386,0.01,2.37,4.11,0.531,0.0
